@@ -32,10 +32,50 @@ Execute Django admin using localhost and create details for 10 entries
 
 ## PROGRAM
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Vehicle Service</title>
+</head>
+<body>
+  <h1>Add Vehicle Service</h1>
 
+  <form method="post">
+    {% csrf_token %}
+
+    <label>
+      Owner:
+      <input type="text" name="owner" required>
+    </label>
+    <br><br>
+
+    <label>
+      Registration number:
+      <input type="text" name="registration_number" required>
+    </label>
+    <br><br>
+
+    <label>
+      Service date:
+      <input type="date" name="service_date" required>
+    </label>
+    <br><br>
+
+    <label>
+      Description:
+      <textarea name="description"></textarea>
+    </label>
+    <br><br>
+
+    <button type="submit">Save service record</button>
+  </form>
+</body>
+</html>
 
 ## OUTPUT
 
+<img width="703" height="538" alt="Screenshot 2026-12-03 132001" src="https://github.com/user-attachments/assets/430b10e7-7919-40bc-b7b4-122adb4b0f30" />
 
 
 ## RESULT
